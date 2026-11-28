@@ -2,10 +2,11 @@ import { Link } from 'react-router-dom';
 import Seo from '../components/Seo';
 import VideoEmbed from '../components/VideoEmbed';
 import EpisodeRow from '../components/EpisodeRow';
+import FeaturedShowRow from '../components/FeaturedShowRow';
 import PlatformButtons from '../components/PlatformButtons';
 import { staticEpisodes } from '../data/static-episodes';
 import {
-  featuredEpisode,
+  homeFeaturedShow,
   followingEpisodes,
   homeHero,
   homeEpisodes,
@@ -97,7 +98,7 @@ export default function Home() {
           <span className="eyebrow eyebrow--red">{homeEpisodes.eyebrow}</span>
           <h2 className="h2" style={{ marginBottom: '2rem' }}>{homeEpisodes.heading}</h2>
 
-          <EpisodeRow episode={featuredEpisode} featured />
+          <FeaturedShowRow show={homeFeaturedShow} />
 
           {staticEpisodes.map((episode) => (
             <EpisodeRow key={episode.id} episode={episode} />

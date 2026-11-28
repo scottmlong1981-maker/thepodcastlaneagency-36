@@ -563,6 +563,11 @@ ul {
   object-fit: cover;
 }
 
+/* Square podcast cover art (the homepage Featured Show). */
+.embed--square {
+  aspect-ratio: 1 / 1;
+}
+
 .embed__button {
   position: absolute;
   inset: 0;

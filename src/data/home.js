@@ -39,6 +39,20 @@ export const homeHero = {
   secondary: { label: 'Get Details', to: WORK_ROUTE },
 };
 
+// The Featured Show at the top of "From the show". To feature a different
+// show later, change these fields and drop its cover art in public/artwork.
+export const homeFeaturedShow = {
+  id: 'her-brave-chapter',
+  name: 'Her Brave Chapter',
+  meta: 'Featured show · with Denise Mehr',
+  artwork: '/artwork/her-brave-chapter.jpg',
+  youtube: 'https://www.youtube.com/@herfifthchapter',
+  apple: 'https://podcasts.apple.com/us/podcast/her-brave-chapter/id6833162004',
+  spotify: 'https://open.spotify.com/show/7ynWjRN571g2oNUVJSRvOb',
+  description:
+    'What if the most exciting chapter of your life is the one you never saw coming?',
+};
+
 export const homeEpisodes = {
   eyebrow: 'Featured episodes',
   heading: 'From the show',
