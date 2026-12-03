@@ -6,7 +6,7 @@
   "description": "Marketing and episode website for The Podcast Lane.",
   "scripts": {
     "dev": "vite",
-    "prebuild": "node scripts/sync-episodes.mjs && node scripts/sync-podcasts.mjs",
+    "prebuild": "node scripts/sync-episodes.mjs && node scripts/sync-podcasts.mjs && node scripts/write-feed-marker.mjs",
     "build": "vite build",
     "preview": "vite preview",
     "sync": "node scripts/sync-episodes.mjs",

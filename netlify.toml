@@ -5,8 +5,9 @@
 [build.environment]
   NODE_VERSION = "20"
 
-# Daily scheduled rebuild so new YouTube episodes appear without a manual deploy.
-# Needs BUILD_HOOK_URL set in Site settings > Environment variables.
+# Daily scheduled check that rebuilds only when YouTube has a new episode, so
+# new episodes appear without a manual deploy and without a deploy every day.
+# Needs BUILD_HOOK_URL set in Project configuration > Environment variables.
 [functions]
   directory = "netlify/functions"
 
