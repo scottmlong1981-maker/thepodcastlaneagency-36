@@ -33,7 +33,7 @@ export async function fetchUploads(fetcher = fetch) {
  * seen. Limiting to recent uploads means a video the build cannot pick up for
  * some reason causes at most a few retries, never a deploy every day forever.
  */
-export function unseenUploads(uploads, seenIds, { now = Date.now(), days = 7 } = {}) {
+export function unseenUploads(uploads, seenIds, { now = Date.now(), days = 14 } = {}) {
   const seen = new Set(seenIds);
   const cutoff = now - days * 24 * 60 * 60 * 1000;
   return uploads.filter(

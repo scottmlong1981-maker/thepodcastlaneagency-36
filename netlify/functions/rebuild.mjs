@@ -1,13 +1,13 @@
 // ---------------------------------------------------------------------------
-// Scheduled function: once a day, checks YouTube for a new episode and only
+// Scheduled function: once a week, checks YouTube for a new episode and only
 // then pokes the Netlify build hook. The build itself is what syncs the feed
 // (see scripts/sync-episodes.mjs, wired to the "prebuild" npm script).
 //
 // Each production deploy costs Netlify credits, so this no longer rebuilds
-// every day. It compares the channel feed with /feed-seen.json, the list of
+// on a timer. It compares the channel feed with /feed-seen.json, the list of
 // video ids the live site was built with, and deploys only when a full-length
-// upload from the last 7 days is missing. A check that cannot reach YouTube
-// does nothing; tomorrow's check tries again.
+// upload from the last 14 days is missing. A check that cannot reach YouTube
+// does nothing; next week's check tries again.
 //
 // Requires one environment variable in Netlify:
 //   BUILD_HOOK_URL  - Project configuration > Developer settings > Build hooks
@@ -66,5 +66,8 @@ export default async () => {
   }
 };
 
-// 13:00 UTC (6 AM Phoenix) daily. The check is cheap; only a deploy costs credits.
-export const config = { schedule: '0 13 * * *' };
+// Once a week: Fridays at 13:00 UTC (6 AM Phoenix), the morning after the
+// usual Thursday release. At most one deploy a week, and none in a week with
+// no new episode. Change the last field (5 = Friday, 0 = Sunday ... 6 =
+// Saturday) to move the day.
+export const config = { schedule: '0 13 * * 5' };
