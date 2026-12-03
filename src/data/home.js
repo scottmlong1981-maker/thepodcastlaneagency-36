@@ -46,11 +46,11 @@ export const homeFeaturedShow = {
   name: 'Her Brave Chapter',
   meta: 'Featured show · with Denise Mehr',
   artwork: '/artwork/her-brave-chapter.jpg',
-  youtube: 'https://www.youtube.com/@herfifthchapter',
+  youtube: 'https://www.youtube.com/channel/UC9pe-3JD4PqTFQOVMTcfrPQ',
   apple: 'https://podcasts.apple.com/us/podcast/her-brave-chapter/id6833162004',
   spotify: 'https://open.spotify.com/show/7ynWjRN571g2oNUVJSRvOb',
   description:
-    'What if the most exciting chapter of your life is the one you never saw coming?',
+    'I’m Denise Mehr, business owner, empath, lawyer-brained, and a woman who blew up her old life to build one that finally fits. Her Brave Chapter is for women in midlife who feel stuck, restless, or ready for something more. No fluff or toxic positivity. Just honest conversations about the messy middle, starting over, finding your voice, and making brave choices.\n\nFrom attorney to entrepreneur, competitive bodybuilder, and owner of seven Stretch Zone franchises, I’ve learned that reinvention takes courage. My mission is to help women remember who they are, stop settling, and create a life that feels like their own.\n\nReinvent. Realign. Rise.',
 };
 
 export const homeEpisodes = {

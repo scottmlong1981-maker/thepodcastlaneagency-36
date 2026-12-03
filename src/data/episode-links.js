@@ -63,6 +63,43 @@ const byId = {
 };
 
 const byTitle = [
+  // Oct 21 – Nov 21, 2026 episodes, newest first.
+  {
+    match: /insurance claims,?\s*bills,?\s*(?:and|&)\s*confusion/i,
+    spotify: 'https://open.spotify.com/episode/6uUEDAwjOPoGGZit2JezYc',
+    apple:
+      'https://podcasts.apple.com/us/podcast/insurance-claims-bills-and-confusion/id1846258935?i=1000803293549',
+  },
+  {
+    match: /senior care conversation families need/i,
+    spotify: 'https://open.spotify.com/episode/1RJjRyRtmfweK7DVG4Q0tU',
+    apple:
+      'https://podcasts.apple.com/us/podcast/the-senior-care-conversation-families-need-to-have/id1846258935?i=1000802646681',
+  },
+  {
+    match: /(?:don[’']?t|do not) have to decide everything at once/i,
+    spotify: 'https://open.spotify.com/episode/5pHOCUxiIdaZ1d8Wl8gOgK',
+    apple:
+      'https://podcasts.apple.com/us/podcast/you-dont-have-to-decide-everything-at-once-featuring/id1846258935?i=1000801158317',
+  },
+  {
+    match: /know your truth,?\s*(?:and|&)\s*own it/i,
+    spotify: 'https://open.spotify.com/episode/2eTLpZlLaQgnuwier16Bw1',
+    apple:
+      'https://podcasts.apple.com/us/podcast/know-your-truth-and-own-it-with-rebecca-poger/id1846258935?i=1000800717098',
+  },
+  {
+    match: /few breaths change your whole day/i,
+    spotify: 'https://open.spotify.com/episode/1we1zdxQsk7y6h5eezoOzE',
+    apple:
+      'https://podcasts.apple.com/us/podcast/can-a-few-breaths-change-your-whole-day-featuring/id1846258935?i=1000799980201',
+  },
+  {
+    match: /better health methods are possible/i,
+    spotify: 'https://open.spotify.com/episode/4gJfRkWgFfykwVHpfIKd4X',
+    apple:
+      'https://podcasts.apple.com/us/podcast/better-health-methods-are-possible-featuring-crystal-baus/id1846258935?i=1000799559829',
+  },
   {
     match: /healing body,?\s*mind,?\s*and soul/i,
     spotify: 'https://open.spotify.com/episode/53ZOUA9iMHe6Qb7YsU0qzq?si=a9a51641e36c4b3b',
