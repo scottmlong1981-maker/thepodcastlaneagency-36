@@ -100,6 +100,31 @@ const byTitle = [
     apple:
       'https://podcasts.apple.com/us/podcast/better-health-methods-are-possible-featuring-crystal-baus/id1846258935?i=1000799559829',
   },
+  // Earlier October episodes, newest first.
+  {
+    match: /how dj barton builds businesses/i,
+    spotify: 'https://open.spotify.com/episode/34WXphsAtlFvqxzItGPgjf',
+    apple:
+      'https://podcasts.apple.com/us/podcast/entrepreneurship-how-dj-barton-builds-businesses-community/id1846258935?i=1000798660750',
+  },
+  {
+    match: /one rug away from the hospital/i,
+    spotify: 'https://open.spotify.com/episode/273W1DjWRpwvxmHvuxaa3W',
+    apple:
+      'https://podcasts.apple.com/us/podcast/is-your-parent-one-rug-away-from-the-hospital/id1846258935?i=1000798385225',
+  },
+  {
+    match: /app change the trades for the better/i,
+    spotify: 'https://open.spotify.com/episode/4sp6NsKR1KrQyvaDqUIUYU',
+    apple:
+      'https://podcasts.apple.com/us/podcast/can-an-app-change-the-trades-for-the-better-with-will-lane/id1846258935?i=1000797846496',
+  },
+  {
+    match: /divorce affect more than your status/i,
+    spotify: 'https://open.spotify.com/episode/1d5wfdDXZjnadsNkrfUb5p',
+    apple:
+      'https://podcasts.apple.com/us/podcast/can-divorce-affect-more-than-your-status-with-kristina/id1846258935?i=1000797483796',
+  },
   {
     match: /healing body,?\s*mind,?\s*and soul/i,
     spotify: 'https://open.spotify.com/episode/53ZOUA9iMHe6Qb7YsU0qzq?si=a9a51641e36c4b3b',
