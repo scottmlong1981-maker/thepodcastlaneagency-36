@@ -114,7 +114,9 @@ const byTitle = [
       'https://podcasts.apple.com/us/podcast/is-your-parent-one-rug-away-from-the-hospital/id1846258935?i=1000798385225',
   },
   {
-    match: /app change the trades for the better/i,
+    // YouTube words this one differently from Apple, so match the guest's
+    // name or the app/trades topic in any order.
+    match: /will\s+lane|change the trades|trades for the better|\bapps?\b.*\btrades?\b|\btrades?\b.*\bapps?\b/i,
     spotify: 'https://open.spotify.com/episode/4sp6NsKR1KrQyvaDqUIUYU',
     apple:
       'https://podcasts.apple.com/us/podcast/can-an-app-change-the-trades-for-the-better-with-will-lane/id1846258935?i=1000797846496',
