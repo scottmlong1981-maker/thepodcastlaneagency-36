@@ -70,16 +70,6 @@ export const podcasts = [
       'At A Place for Seniors, we believe no family should have to navigate senior care alone. We\u2019re a free service dedicated to helping you find the perfect independent living, assisted living, memory care, or home care option for you or your loved one — across the Southwest: Arizona, New Mexico, Utah, and Colorado. Our mission is built on compassion, trust, and guidance, making sure every family feels supported, cared for, and confident every step of the way.',
   },
   {
-    id: 'conversations-with-women-who-lead',
-    name: 'Conversations with Women Who Lead',
-    youtube: 'https://www.youtube.com/@conversationswithwomenwholead',
-    apple:
-      'https://podcasts.apple.com/us/podcast/conversations-w-women-who-lead-a-business-podcast/id1878385674',
-    spotify: 'https://open.spotify.com/show/06axVJf4sj2RNPCBubZuxA?si=8a4d12ee55964b49',
-    description:
-      'Welcome to Conversations with Women Who Lead. I\u2019m Ann Marie McHenry, your host and guide to the real conversations that lead the way. Join us from wherever you are, whether you\u2019re growing a business, at home wondering where to start, or navigating the everyday moments where decisions shape your life… you belong here. We\u2019re diving into the nurturing stories of how we got here, what we wish we knew sooner, what\u2019s actually working in our businesses and relationships… and the challenges we face along the way. Come as you are and take notes, as we bring you honest conversations, a little fun, and a lot of growth. We appreciate you for taking a step into your future with us. Now let\u2019s get started.',
-  },
-  {
     id: 'the-making-love-podcast',
     name: 'The Making Love Podcast',
     youtube: 'https://www.youtube.com/@makinglovepodcast',
